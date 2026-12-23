@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember &amp; Oak | Wood-fired kitchen, Jaipur</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- header -->
+    <header>
+        <div class="wrap bar">
+            <a href="#top" class="logo">Ember <i>&amp;</i> Oak</a>
+            <nav>
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#chef">Our story</a></li>
+                    <li><a href="#say">Reviews</a></li>
+                    <li><a href="#visit" class="book">Book a table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- hero -->
+        <section class="wrap hero">
+            <div>
+                <p class="hand">wood-fired kitchen, Jaipur</p>
+                <h1>Come hungry. Stay a <em>little</em> longer.</h1>
+                <p>We're a small family kitchen with one big oak-fired oven. Everything is made that morning, shared at the table, and never rushed.</p>
+                <a href="#menu" class="btn fill">See today's menu</a>
+                <a href="#visit" class="btn">Find us</a>
+            </div>
+            <div class="photo">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="A plate fresh from the kitchen">
+                <div class="stamp">cooking on fire since 2012</div>
+            </div>
+        </section>
+
+        <!-- menu -->
+        <section class="band" id="menu">
+            <div class="wrap">
+                <div class="sec-title">
+                    <p class="hand">what's cooking this week</p>
+                    <h2>The menu</h2>
+                </div>
+
+                <div class="menu">
+                    <div>
+                        <h3>From the oven</h3>
+                        <div class="item"><b>Margherita</b><span class="dots"></span><span class="price">₹599</span></div>
+                        <small>tomato, basil, creamy mozzarella</small>
+                        <div class="item"><b>Smoked paneer pizza</b><span class="dots"></span><span class="price">₹649</span></div>
+                        <small>with roasted peppers and a little chilli</small>
+                        <div class="item"><b>Oak-roasted vegetables</b><span class="dots"></span><span class="price">₹449</span></div>
+                        <small>whatever the farm sent us today</small>
+                    </div>
+
+                    <div>
+                        <h3>Bowls &amp; plates</h3>
+                        <div class="item"><b>Garden grain bowl</b><span class="dots"></span><span class="price">₹499</span></div>
+                        <small>warm grains, herbs, tahini</small>
+                        <div class="item"><b>Chef's plate of the day</b><span class="dots"></span><span class="price">₹849</span></div>
+                        <small>ask your server, it changes daily</small>
+                        <div class="item"><b>Honey pancakes</b><span class="dots"></span><span class="price">₹349</span></div>
+                        <small>berries, cream, warm honey</small>
+                    </div>
+                </div>
+
+                <p class="hand menu-note">psst... tell us about any allergies, we're happy to adjust!</p>
+            </div>
+        </section>
+
+        <!-- our story -->
+        <section class="wrap chef" id="chef">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Inside the restaurant">
+            <div>
+                <p class="hand">a note from the kitchen</p>
+                <h2>It started with one oven and a lot of hope</h2>
+                <p>My brother and I opened Ember &amp; Oak after years of cooking for friends on weekends. Honestly, we had no idea if anyone would show up.</p>
+                <p>They did. Now we cook for families, first dates and the odd birthday party, but we still light the oven ourselves every morning.</p>
+                <p class="hand sign">Rohan &amp; Meera</p>
+            </div>
+        </section>
+
+        <!-- reviews -->
+        <section class="say" id="say">
+            <div class="wrap">
+                <h2>Kind words from our guests</h2>
+                <div class="notes">
+                    <div class="note">
+                        <p>The margherita is the best I've had in Rajasthan. We came back two days later just for it.</p>
+                        <span>Ananya, Delhi</span>
+                    </div>
+                    <div class="note">
+                        <p>Quiet, warm and the staff remembered our kid's name. Proper homely feeling.</p>
+                        <span>Vikram, Jaipur</span>
+                    </div>
+                    <div class="note">
+                        <p>Booked for my parents' anniversary and they loved it. That honey pancake though!</p>
+                        <span>Sneha, Udaipur</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- visit and booking -->
+        <section class="wrap visit" id="visit">
+            <div>
+                <p class="hand">we'd love to see you</p>
+                <h2>Come say hi</h2>
+                <p>24 Lake Road, Jaipur<br>+91 98765 43210 &bull; hello@emberandoak.com</p>
+
+                <ul class="hours">
+                    <li><span>Mon to Fri</span><span>12 pm - 11 pm</span></li>
+                    <li><span>Saturday</span><span>11 am - 12 am</span></li>
+                    <li><span>Sunday</span><span>11 am - 10 pm</span></li>
+                </ul>
+
+                <p>Walk-ins are welcome, but weekends fill up fast.</p>
+            </div>
+
+            <form action="#" method="post">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Priya">
+
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" placeholder="So we can confirm">
+
+                <div class="two">
+                    <div>
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+                    <div>
+                        <label for="guests">Guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="12" value="2">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn fill">Save my table</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <div class="wrap">
+            <span class="logo">Ember &amp; Oak</span>
+            Made with love and a lot of smoke. &copy; 2026
+        </div>
+    </footer>
+
+</body>
+</html>+

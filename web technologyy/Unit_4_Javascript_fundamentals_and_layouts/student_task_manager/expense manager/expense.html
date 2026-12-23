@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>My Expense Tracker</h1>
+      <p>Keep track of what you spend</p>
+    </div>
+
+    <!-- totals -->
+    <div class="stats">
+      <div>
+        <span>Total spent</span>
+        <strong id="total-amount">₹0.00</strong>
+      </div>
+      <div>
+        <span>Transactions</span>
+        <strong id="total-count">0</strong>
+      </div>
+      <div>
+        <span>This month</span>
+        <strong id="month-amount">₹0.00</strong>
+      </div>
+      <div>
+        <span>Biggest expense</span>
+        <strong id="highest-amount">₹0.00</strong>
+        <small id="highest-title">No expenses yet</small>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="layout">
+
+      <!-- left side: form and budget -->
+      <aside>
+        <section>
+          <h2 id="form-heading">Add Expense</h2>
+
+          <form id="expense-form">
+            <label for="title">Title</label>
+            <input type="text" id="title" placeholder="e.g. Lunch at canteen">
+
+            <label for="amount">Amount (₹)</label>
+            <input type="number" id="amount" placeholder="e.g. 120" step="0.01">
+
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="">Select category</option>
+              <option value="Food">Food</option>
+              <option value="Shopping">Shopping</option>
+              <option value="Travel">Travel</option>
+              <option value="Education">Education</option>
+              <option value="Entertainment">Entertainment</option>
+              <option value="Others">Others</option>
+            </select>
+
+            <label for="date">Date</label>
+            <input type="date" id="date">
+
+            <p id="error-message"></p>
+
+            <div class="button-row">
+              <button type="submit" id="submit-btn" class="btn btn-green">Add Expense</button>
+              <button type="button" id="cancel-btn" class="btn btn-grey hidden">Cancel</button>
+            </div>
+          </form>
+        </section>
+
+        <section>
+          <h2>Monthly Budget</h2>
+
+          <input type="number" id="budget-input" placeholder="Budget for this month (₹)">
+          <div class="button-row">
+            <button type="button" id="save-budget-btn" class="btn btn-green">Save</button>
+            <button type="button" id="reset-budget-btn" class="btn btn-grey">Remove</button>
+          </div>
+
+          <div class="bar-bg">
+            <div class="bar-fill" id="budget-bar"></div>
+          </div>
+          <p id="budget-text">No budget set for this month.</p>
+          <p id="budget-note"></p>
+        </section>
+      </aside>
+
+      <!-- right side: history -->
+      <section class="history">
+        <h2>Expense History</h2>
+
+        <div class="filter-row">
+          <input type="text" id="search-input" placeholder="Search by title">
+
+          <select id="filter-category">
+            <option value="All">All categories</option>
+            <option value="Food">Food</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Travel">Travel</option>
+            <option value="Education">Education</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Others">Others</option>
+          </select>
+
+          <select id="sort-by">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="high">Highest amount</option>
+            <option value="low">Lowest amount</option>
+          </select>
+
+          <button type="button" id="reset-filter-btn" class="btn btn-grey">Reset</button>
+          <button type="button" id="clear-all-btn" class="btn btn-red">Clear All</button>
+        </div>
+
+        <p id="showing-text"></p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th class="right">Amount</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="expense-table-body"></tbody>
+          </table>
+        </div>
+
+        <p id="empty-message" class="hidden">No expenses yet. Add one using the form.</p>
+      </section>
+
+    </div>
+
+    <!-- summaries -->
+    <div class="summaries">
+      <section>
+        <h2>Spending by Category</h2>
+        <ul id="category-list" class="summary-list"></ul>
+      </section>
+
+      <section>
+        <h2>Monthly Summary</h2>
+        <ul id="month-list" class="summary-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>College practical project - HTML, CSS and JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
